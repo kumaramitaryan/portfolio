@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amit Kumar - Portfolio</title>
+    <meta name="description" content="Full-stack developer portfolio showcasing projects and skills">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <a href="#home">Amit Kumar</a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Amit Kumar</span>
+                </h1>
+                <h2 class="hero-subtitle">Project Lead - Persistent Systems</h2>
+                <p class="hero-description">
+                    I am a Project Lead with 10+ years of experience in software development. 
+                    I specialize in C/C++, Python technologies and have extensive experience 
+                    in analysis, design, development, enhancement, and maintenance of application systems. 
+                    I am also a Certified Scrum Master.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-image">
+                    <img src="profile.jpg" alt="Amit Kumar - Project Lead" class="profile-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="profile-icon" style="display:none;">👨‍💻</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I am Amit Kumar, a Project Lead at Persistent Systems with 10+ years of experience 
+                        in software development. My expertise spans across C/C++, Python technologies 
+                        with strong background in analysis, design, development, enhancement, and maintenance 
+                        of application systems. I am also a Certified Scrum Master.
+                    </p>
+                    <p>
+                        Throughout my career, I have worked with companies like Persistent Systems, Tech Mahindra, 
+                        and Amdocs, handling various roles from C++ Software Developer to Project Lead. 
+                        I specialize in liaising with clients to gather requirements, evaluate feasibility, 
+                        analyze changes, and lead unit testing of components.
+                    </p>
+                    <p>
+                        When I'm not working, I enjoy spending quality time with my spouse Hemlata Singh, who is a Civil Engineer. 
+                        We both share a passion for traveling to new places and playing badminton together. 
+                        These activities help us stay active and create wonderful memories while balancing our professional lives.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>3</h3>
+                            <p>Companies Worked</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Technologies</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-image-placeholder">
+                        <div class="about-icon">🚀</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="experience-table-container">
+                <table class="experience-table">
+                    <thead>
+                        <tr>
+                            <th>Position</th>
+                            <th>Company</th>
+                            <th>Duration</th>
+                            <th>Key Skills</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="position">Project Lead</td>
+                            <td class="company">Persistent Systems</td>
+                            <td class="duration">April 2023 - Present</td>
+                            <td class="skills">
+                                <span class="skill-tag">C++</span>
+                                <span class="skill-tag">PostgreSQL</span>
+                                <span class="skill-tag">Project Management</span>
+                                <span class="skill-tag">Client Liaison</span>
+                            </td>
+                            <td class="description">Leading projects and liaising with clients to gather requirements and evaluate feasibility. Analyzing changes, incorporating them, leading unit testing of components and following up the release.</td>
+                        </tr>
+                        <tr>
+                            <td class="position">Tech Lead - C++</td>
+                            <td class="company">Tech Mahindra</td>
+                            <td class="duration">January 2022 - April 2023</td>
+                            <td class="skills">
+                                <span class="skill-tag">Pro*C</span>
+                                <span class="skill-tag">SQL</span>
+                                <span class="skill-tag">C++</span>
+                                <span class="skill-tag">Technical Leadership</span>
+                            </td>
+                            <td class="description">Led technical aspects of C++ development projects. Liaised with clients to gather requirements and evaluate feasibility. Analyzed changes, incorporated them, and led unit testing of components.</td>
+                        </tr>
+                        <tr>
+                            <td class="position">Advanced Software Developer</td>
+                            <td class="company">Amdocs</td>
+                            <td class="duration">March 2020 - January 2022</td>
+                            <td class="skills">
+                                <span class="skill-tag">C</span>
+                                <span class="skill-tag">VC++</span>
+                                <span class="skill-tag">VB Scripting</span>
+                                <span class="skill-tag">MFC</span>
+                                <span class="skill-tag">AT&T Systems</span>
+                            </td>
+                            <td class="description">Worked on a Desktop Application used in AT&T call centers and vendor locations, used by service representatives/vendors to handle calls regarding billing inquiries and ordering services.</td>
+                        </tr>
+                        <tr>
+                            <td class="position">Senior Developer</td>
+                            <td class="company">Amdocs</td>
+                            <td class="duration">2017 - 2020</td>
+                            <td class="skills">
+                                <span class="skill-tag">C</span>
+                                <span class="skill-tag">C++</span>
+                                <span class="skill-tag">Unix</span>
+                                <span class="skill-tag">SQL</span>
+                                <span class="skill-tag">Module Development</span>
+                            </td>
+                            <td class="description">Worked as an Individual Contributor for a Module in a project suite, engaging from requirement gathering till deployment. Involved in complete software development lifecycle.</td>
+                        </tr>
+                        <tr>
+                            <td class="position">C++ Software Developer</td>
+                            <td class="company">Amdocs</td>
+                            <td class="duration">2015 - 2017</td>
+                            <td class="skills">
+                                <span class="skill-tag">C</span>
+                                <span class="skill-tag">C++</span>
+                                <span class="skill-tag">Unix</span>
+                                <span class="skill-tag">SQL</span>
+                                <span class="skill-tag">Telecom Systems</span>
+                            </td>
+                            <td class="description">Worked as a C++ developer in one of the projects in Amdocs India, which is a fully automated, screen-based telecom application for telecommunications throughout UK.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid" id="projects-grid">
+                <!-- Projects will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">💻</div>
+                    <h3 class="skill-category-title">Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">C/C++</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="89"></div>
+                            </div>
+                            <span class="skill-percentage">89%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🗄️</div>
+                    <h3 class="skill-category-title">Database & Systems</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">SQL/MySQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">PostgreSQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Unix/Shell Scripting</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🛠️</div>
+                    <h3 class="skill-category-title">Tools & Technologies</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">GIT/SVN</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">DevOps</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MFC</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Azure</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's work together!</h3>
+                    <p>
+                        I'm always interested in new opportunities and exciting projects. 
+                        Whether you have a question or just want to say hi, feel free to reach out!
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Email:</strong>
+                            <a href="mailto:Kumaramitaryan@gmail.com">Kumaramitaryan@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Phone:</strong>
+                            <a href="tel:+919145487961">+91 91454 87961</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Location:</strong>
+                            <span>Whisting Palms, Wakad, Pune</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://kumaramitaryan.github.io/MeetAmit.github.io/" target="_blank" rel="noopener noreferrer">
+                            Portfolio
+                        </a>
+                        <a href="https://www.linkedin.com/in/amit-kumar-8961a372/" target="_blank" rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
+                        <a href="mailto:Kumaramitaryan@gmail.com" target="_blank" rel="noopener noreferrer">
+                            Email
+                        </a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div id="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; <span id="current-year"></span> Amit Kumar. All rights reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
